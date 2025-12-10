@@ -195,3 +195,6 @@
     #   Pylance is an optional plugin for Visual Studio Code that provides enhanced and
     #   additional features to the editor for Python developers.
     .vscode/
+model_log.md
+
+node_modules
